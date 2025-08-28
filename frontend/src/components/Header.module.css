@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 9vh;
+  background-color: rgb(200, 200, 255);
+}
+
+.logo {
+  display: block;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  color: #373737;
+}
+
+.logoImage {
+  width: 150px;
+  height: 60px;
+}
+
+.searchContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+}
+
+.searchBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  padding: 9px;
+  font-size: 1.05rem;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+
+.searchButton {
+  cursor: pointer;
+  padding: 10px 18px;
+  border: 1px solid rgb(60, 60, 60);
+  background-color: #ad78f7;
+}
+
+.searchButton:hover {
+  background-color: #8935ff;
+}
+
+.about {
+  cursor: pointer;
+  text-decoration: none;
+  color: #373737;
+}

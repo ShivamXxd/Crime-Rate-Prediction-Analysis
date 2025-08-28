@@ -1,0 +1,22 @@
+.aiButton {
+  font-size: 18px;
+  padding: 8px 20px;
+  color: white;
+  background-color: #ad78f7;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.suggestionBox {
+  margin-top: 10px;
+  font-size: 16px;
+  text-align: center;
+  max-width: 200px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
